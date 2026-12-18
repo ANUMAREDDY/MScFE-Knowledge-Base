@@ -7,3 +7,15 @@ KDE is a statistical technique used to estimate the probability density of conti
 
 Histogram:
 Groups observations together into bins and display there frequencies.
+
+Constant Maturity Treasury(CMT) yield curve:
+It represent the relationship between interest rates on US treasury securities and the maturities,
+ranging from 1 month to 30 years.
+
+Types of yield curves:
+1. Normal yield curve:
+Short-term yield < long-term yields
+2. Inverted yield curves:
+Short-term > long-term
+3. Flat yield curve:
+Short-term(3.1%) ~= long-term(3.2%)

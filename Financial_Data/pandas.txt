@@ -3,3 +3,15 @@ Pandas Library learnings:
 .loc[] : 
 Is used on dataframes to select the rows and columns based on labeled names.
 Ex: df.loc[rows, colums]
+To select multiple rows and colums
+df.loc[row1, row2, colum1, column2]
+df.loc[start:end] - Select a range of row labels
+df.loc[row, column] = value - update a value
+
+iloc[] : 
+integer location based Index.
+Ex: df.iloc[row_position, column_position]
+
+Example:
+df['2004-06-01':'2006-06-30'].resample('3M').last()
+resample('3M').last() - Take samples for every 3 months the last data point.
