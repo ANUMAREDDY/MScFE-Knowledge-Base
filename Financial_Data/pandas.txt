@@ -1,0 +1,5 @@
+Pandas Library learnings:
+
+.loc[] : 
+Is used on dataframes to select the rows and columns based on labeled names.
+Ex: df.loc[rows, colums]
