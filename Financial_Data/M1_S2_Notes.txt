@@ -1,0 +1,9 @@
+
+what is a pairplot?
+A pairplot visualizes relationship between all the numerical data points in a dataset.
+
+Kernel Density Estimation(KDE):
+KDE is a statistical technique used to estimate the probability density of continous variables.
+
+Histogram:
+Groups observations together into bins and display there frequencies.
