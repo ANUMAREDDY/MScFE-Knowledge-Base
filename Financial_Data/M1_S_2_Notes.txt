@@ -1,0 +1,7 @@
+Logrithmic returns: 
+These returns are additive overtime.
+but, we can't add returns based on portfolio weights, ended up little over.
+
+Simple (discrete) returns: vice versa to Logrithmic returns.
+These can't be added overtime.
+but we can add the returns based on portfolio weights.
