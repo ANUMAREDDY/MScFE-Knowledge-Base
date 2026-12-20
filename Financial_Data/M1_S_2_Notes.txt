@@ -5,3 +5,6 @@ but, we can't add returns based on portfolio weights, ended up little over.
 Simple (discrete) returns: vice versa to Logrithmic returns.
 These can't be added overtime.
 but we can add the returns based on portfolio weights.
+
+Mean-variance Framework:
+Investors analyse the investments based on Expected Returns(mean) and risk (variance or standard deviation).
