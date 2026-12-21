@@ -8,3 +8,11 @@ but we can add the returns based on portfolio weights.
 
 Mean-variance Framework:
 Investors analyse the investments based on Expected Returns(mean) and risk (variance or standard deviation).
+
+Investment Analysis:
+In these analysises we use either Annualized avg returns or daily returns to predict future or compare.
+comparability: For comparing different time periods annualized returns are used because daily returns are not
+suitable or misleading if investments time periods are not same.
+Future Value calculation: we use  annualized avg returns 
+Volatilty analysis: daily returns are suitable since it will provide more granular data.
+
