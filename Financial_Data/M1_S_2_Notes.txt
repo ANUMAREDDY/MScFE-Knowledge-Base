@@ -16,3 +16,11 @@ suitable or misleading if investments time periods are not same.
 Future Value calculation: we use  annualized avg returns 
 Volatilty analysis: daily returns are suitable since it will provide more granular data.
 
+To find SMA(Simple Moving Average):
+
+.rolling(50).mean() 
+calculation: 
+Rows 0–48 → NaN
+Row 49 → Average of rows 0–49
+Row 50 → Average of rows 1–50
+Row 51 → Average of rows 2–51
